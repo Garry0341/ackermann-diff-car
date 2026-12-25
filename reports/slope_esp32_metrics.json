@@ -1,0 +1,30 @@
+{
+  "test_01_2wire_hall_pcnt": {
+    "steps_per_rev": 60,
+    "forward_steps_ok": true,
+    "unpowered_rollback_steps_ok": true,
+    "glitch_rejected_count": 1
+  },
+  "test_02_slope_rollback_recovery": {
+    "slope_deg": 10.0,
+    "auto_hold_max_creep_v_m_s": 0.0,
+    "peak_rollback_speed_m_s": -0.904,
+    "recovery_to_forward_time_s": 0.02,
+    "final_climb_speed_m_s": 1.2,
+    "final_lateral_drift_m": 2.355
+  },
+  "test_03_uphill_left_turn": {
+    "slope_deg": 8.0,
+    "target_curvature_1_m": 0.4646,
+    "measured_curvature_1_m": 0.4494,
+    "curvature_error_pct": 3.28,
+    "min_inner_wheel_rad_s": 9.9,
+    "final_climb_speed_m_s": 1.1
+  },
+  "test_04_lidar_aeb_override": {
+    "speed_before_cap_m_s": 1.977,
+    "speed_during_0.7_cap_m_s": 0.728,
+    "aeb_full_stop_time_s": 0.26,
+    "final_speed_after_aeb_m_s": 0.0
+  }
+}

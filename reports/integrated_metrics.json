@@ -1,0 +1,61 @@
+{
+  "test_01_ackermann_geometry": {
+    "L_0.45m": {
+      "expected_radius_m": 0.965,
+      "measured_radius_m": 0.966,
+      "error_pct": 0.1
+    },
+    "L_0.75m": {
+      "expected_radius_m": 1.6084,
+      "measured_radius_m": 1.613,
+      "error_pct": 0.29
+    }
+  },
+  "test_02_multi_speed_offset": {
+    "LOW_0.5m/s": {
+      "effective_front_angle_deg": 15.52,
+      "steady_turn_radius_m": 1.614
+    },
+    "MID_1.3m/s": {
+      "effective_front_angle_deg": 11.75,
+      "steady_turn_radius_m": 2.164
+    },
+    "HIGH_2.2m/s": {
+      "effective_front_angle_deg": 6.07,
+      "steady_turn_radius_m": 4.235
+    }
+  },
+  "test_03_rollover_guard": {
+    "peak_ltr_without_guard": 1.401,
+    "peak_ltr_with_guard": 0.567,
+    "rollover_occurred_without_guard": true,
+    "rollover_occurred_with_guard": false,
+    "peak_lat_accel_without_guard_m_s2": 10.88,
+    "peak_lat_accel_with_guard_m_s2": 4.4,
+    "min_corner_speed_with_assist_m_s": 2.85
+  },
+  "test_04_s_curve": {
+    "total_x_m": 8.43,
+    "lane_shift_y_m": 1.111,
+    "peak_yaw_rate_rad_s": 0.77,
+    "final_yaw_rate_rad_s": 0.042,
+    "final_heading_deg": -0.96
+  },
+  "test_05_drive_coast_resume": {
+    "kappa_before_coast_1_m": 0.3925,
+    "kappa_during_coast_1_m": 0.3979,
+    "curvature_drift_pct": 1.38,
+    "idle_coast_speed_m_s": 0.4,
+    "reaccelerated_final_speed_m_s": 1.5
+  },
+  "test_06_hal_sc_speedometer": {
+    "zs_x11h_brake_gpio_high": true,
+    "zs_x11h_linear_brake_duty": 1.0,
+    "zs_x11f_brake_gpio_high": false,
+    "sc_calibrated_ppr": 45.0,
+    "sc_inferred_mode": "3x 极对数三相合成脉冲 (JY01 常见每电周期3脉，45 PPR)",
+    "dashboard_speed_km_h": 7.2,
+    "dashboard_trip_m": 2.0,
+    "dashboard_rollover_risk_pct": 20.3
+  }
+}

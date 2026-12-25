@@ -1,0 +1,59 @@
+{
+  "test_01_uniform_accel": {
+    "target_v_m_s": 1.6,
+    "final_v_m_s": 1.599,
+    "steady_error_m_s": 0.001,
+    "overshoot_pct": 0.62,
+    "mean_ramp_accel_m_s2": 1.0,
+    "peak_accel_m_s2": 1.152,
+    "final_lateral_drift_m": 0.013
+  },
+  "test_02_cross_coupling": {
+    "max_lateral_drift_no_cc_m": 0.4742,
+    "max_lateral_drift_with_cc_m": 0.086,
+    "drift_reduction_pct": 81.9,
+    "max_heading_err_no_cc_deg": 8.56,
+    "max_heading_err_with_cc_deg": 1.6
+  },
+  "test_03_caster_disturbance": {
+    "caster_init_deg": 65.0,
+    "final_x_m": 3.51,
+    "final_lateral_drift_m": 0.0152,
+    "final_heading_deg": -0.51
+  },
+  "test_04_straight_coast": {
+    "freewheel_final_drift_m": 2.9922,
+    "freewheel_final_heading_deg": -145.15,
+    "idle_creep_final_drift_m": 0.0298,
+    "idle_creep_final_v_m_s": 0.351,
+    "coast_stop_final_drift_m": 0.0291,
+    "coast_stop_final_v_m_s": 0.0024
+  },
+  "test_05_curve_coast": {
+    "target_turn_radius_m": 1.6,
+    "freewheel_max_radial_err_m": 0.4334,
+    "idle_creep_max_radial_err_m": 0.0589,
+    "coast_stop_max_radial_err_m": 0.0564
+  },
+  "test_06_pwm_desaturation": {
+    "target_curvature_1_m": 0.7,
+    "kappa_without_desat": 0.5358,
+    "kappa_with_desat": 0.6864,
+    "curvature_error_without_desat": 0.1642,
+    "curvature_error_with_desat": 0.0136
+  },
+  "test_07_faults_and_quantization": {
+    "discrete_encoder_drift_m": 0.0051,
+    "pwm_jump_on_120rads_spike": 0.12,
+    "tach_disconnect_cutoff_time_s": 0.68,
+    "watchdog_final_speed_m_s": 0.0022
+  },
+  "test_08_hoverboard_zs_x11f": {
+    "wheel_radius_m": 0.1,
+    "hall_steps_per_rev": 90.0,
+    "brake_interlock_triggered": true,
+    "reverse_deadtime_triggered": true,
+    "unsafe_high_speed_dir_flip": false,
+    "final_reverse_v_m_s": -1.0
+  }
+}

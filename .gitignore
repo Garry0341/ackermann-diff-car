@@ -1,0 +1,13 @@
+# Python / build / IDE artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+build/
+sdkconfig
+sdkconfig.old
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
